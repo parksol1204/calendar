@@ -20,6 +20,12 @@ function setupEventListeners() {
         renderCalendar();
     });
 
+    // 이번 주 버튼
+    document.getElementById('todayBtn').addEventListener('click', () => {
+        currentWeekOffset = 0;
+        renderCalendar();
+    });
+
     // 필터 탭
     document.querySelectorAll('.filter-tab').forEach(tab => {
         tab.addEventListener('click', (e) => {
@@ -82,6 +88,14 @@ function renderCalendar() {
     // 주 표시 업데이트
     document.getElementById('currentWeek').textContent = 
         `${formatDisplayDate(monday)} - ${formatDisplayDate(sunday)}`;
+    
+    // 이번 주 버튼 표시/숨김
+    const todayBtn = document.getElementById('todayBtn');
+    if (currentWeekOffset === 0) {
+        todayBtn.style.display = 'none';
+    } else {
+        todayBtn.style.display = 'inline-block';
+    }
     
     const calendarGrid = document.getElementById('calendar');
     calendarGrid.innerHTML = '';
@@ -180,9 +194,21 @@ function createEventCard(event) {
     
     const countryFlag = getCountryFlag(event.country);
     
+    // 발표 수치 표시 HTML
+    let resultHTML = '';
+    if (isAnnounced && event.result) {
+        resultHTML = `
+            <div class="event-result">
+                <span class="result-badge-small">발표완료</span>
+                <span class="result-value-small">${event.result.value}</span>
+            </div>
+        `;
+    }
+    
     card.innerHTML = `
         <div class="event-time">${event.time}${isAnnounced ? ' ✓' : ''}</div>
         <div class="event-title">${event.title}</div>
+        ${resultHTML}
         <div class="event-meta">
             <span class="event-country">${countryFlag} ${event.country}</span>
             <span class="importance-badge ${event.importance}">

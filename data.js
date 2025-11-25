@@ -134,6 +134,12 @@ const economicEvents = [
             realEstate: 50,
             stock: 65
         },
+        result: {
+            announced: true,
+            value: '순이익 1.8조원',
+            previous: '1.6조원',
+            analysis: '이자이익 증가로 실적 개선'
+        },
         articles: [
             { title: 'KB금융, 이자이익 증가로 실적 개선', url: '#' },
             { title: '금융주 실적 호조...배당 기대감 상승', url: '#' }
@@ -151,6 +157,12 @@ const economicEvents = [
             market: 50,
             realEstate: 90,
             stock: 45
+        },
+        result: {
+            announced: true,
+            value: '서울 아파트 0.15% 상승',
+            previous: '0.12% 상승',
+            analysis: '강남권 중심 상승세 지속'
         },
         articles: [
             { title: '서울 아파트값 상승세 지속...강남 중심', url: '#' },
@@ -170,6 +182,12 @@ const economicEvents = [
             realEstate: 30,
             stock: 85
         },
+        result: {
+            announced: true,
+            value: 'EPS $1.89 (예상 $1.84)',
+            previous: 'EPS $1.55',
+            analysis: '광고 매출 회복과 클라우드 성장으로 호실적'
+        },
         articles: [
             { title: '구글 실적 발표...광고 매출 회복세', url: '#' },
             { title: '구글 클라우드 성장 가속화', url: '#' }
@@ -188,6 +206,12 @@ const economicEvents = [
             realEstate: 35,
             stock: 50
         },
+        result: {
+            announced: true,
+            value: '수입물가 전월 대비 -0.8%',
+            previous: '-0.5%',
+            analysis: '원자재 가격 하락으로 수입물가 안정'
+        },
         articles: [
             { title: '수입물가 하락세...원자재 가격 안정', url: '#' }
         ]
@@ -204,6 +228,12 @@ const economicEvents = [
             market: 45,
             realEstate: 25,
             stock: 70
+        },
+        result: {
+            announced: true,
+            value: '영업이익 3.2조원',
+            previous: '2.9조원',
+            analysis: '해외 판매 호조로 실적 개선'
         },
         articles: [
             { title: '기아, 해외 판매 호조로 실적 개선', url: '#' },
@@ -222,6 +252,12 @@ const economicEvents = [
             market: 50,
             realEstate: 55,
             stock: 55
+        },
+        result: {
+            announced: true,
+            value: 'CSI 103.5',
+            previous: '100.7',
+            analysis: '물가 안정으로 소비심리 개선'
         },
         articles: [
             { title: '소비자심리 개선...내수 회복 기대', url: '#' },
@@ -243,6 +279,12 @@ const economicEvents = [
             realEstate: 85,
             stock: 80
         },
+        result: {
+            announced: true,
+            value: '기준금리 3.25% 동결',
+            previous: '3.25%',
+            analysis: '물가 안정세 지속으로 금리 동결 결정'
+        },
         articles: [
             { title: '한은 금리 동결 전망 우세...물가 안정세 지속', url: '#' },
             { title: '기준금리 결정 앞두고 시장 긴장감 고조', url: '#' },
@@ -261,6 +303,12 @@ const economicEvents = [
             market: 75,
             realEstate: 70,
             stock: 65
+        },
+        result: {
+            announced: true,
+            value: '전년 대비 2.3% 상승',
+            previous: '2.5% 상승',
+            analysis: '물가 상승률 둔화로 안정세 지속'
         },
         articles: [
             { title: '11월 소비자물가 2%대 중반 예상...안정세 지속', url: '#' },
@@ -390,6 +438,12 @@ const economicEvents = [
             realEstate: 25,
             stock: 80
         },
+        result: {
+            announced: true,
+            value: '영업이익 7.3조원',
+            previous: '3.7조원',
+            analysis: 'HBM 수요 급증으로 사상 최대 실적 달성'
+        },
         articles: [
             { title: 'SK하이닉스, HBM 호황에 사상 최대 실적 전망', url: '#' },
             { title: 'AI 반도체 수요 급증...SK하이닉스 수혜 기대', url: '#' }
@@ -407,6 +461,12 @@ const economicEvents = [
             market: 70,
             realEstate: 30,
             stock: 95
+        },
+        result: {
+            announced: true,
+            value: 'EPS $0.81 (예상 $0.75)',
+            previous: 'EPS $0.40',
+            analysis: 'AI 칩 수요 폭발로 시장 예상 크게 상회'
         },
         articles: [
             { title: '엔비디아 실적 발표 D-1...AI 수요 지속 여부 관건', url: '#' },
