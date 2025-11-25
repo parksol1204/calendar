@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MK 경제캘린더 - 이번 주 꼭 알아야 할 경제 일정</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 MK 경제캘린더</h1>
+            <p class="subtitle">주요 경제 일정을 한눈에 확인하세요</p>
+        </header>
+
+        <div class="controls-section">
+            <div class="week-selector">
+                <button id="prevWeek" class="nav-btn">◀ 이전 주</button>
+                <span id="currentWeek" class="week-display"></span>
+                <button id="nextWeek" class="nav-btn">다음 주 ▶</button>
+            </div>
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-filter="all">전체</button>
+                <button class="filter-tab" data-filter="high">중요</button>
+                <button class="filter-tab" data-filter="korea">한국</button>
+                <button class="filter-tab" data-filter="usa">미국</button>
+            </div>
+        </div>
+
+        <div class="calendar-container">
+            <div id="calendar" class="calendar-grid"></div>
+        </div>
+    </div>
+
+    <!-- 이벤트 상세 모달 -->
+    <div id="eventModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle"></h2>
+                <button class="close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="event-details">
+                    <div class="detail-row">
+                        <div class="detail-label">일시</div>
+                        <div class="detail-value" id="modalTime"></div>
+                    </div>
+                    <div class="event-summary" id="modalSummary"></div>
+                    <div class="impact-section">
+                        <h3>영향도</h3>
+                        <div class="impact-indicators">
+                            <div class="impact-item">
+                                <span class="impact-label">시장</span>
+                                <div class="impact-bar">
+                                    <div id="impactMarket" class="impact-fill"></div>
+                                </div>
+                                <span class="impact-value" id="impactMarketValue"></span>
+                            </div>
+                            <div class="impact-item">
+                                <span class="impact-label">부동산</span>
+                                <div class="impact-bar">
+                                    <div id="impactRealEstate" class="impact-fill"></div>
+                                </div>
+                                <span class="impact-value" id="impactRealEstateValue"></span>
+                            </div>
+                            <div class="impact-item">
+                                <span class="impact-label">주식</span>
+                                <div class="impact-bar">
+                                    <div id="impactStock" class="impact-fill"></div>
+                                </div>
+                                <span class="impact-value" id="impactStockValue"></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="resultSection" class="result-section" style="display: none;">
+                        <h3>� 발표 결과경</h3>
+                        <div id="resultContent"></div>
+                    </div>
+                    <div class="articles-section">
+                        <h3>📰 관련 매일경제 기사</h3>
+                        <div id="relatedArticles" class="articles-list"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
